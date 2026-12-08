@@ -49,6 +49,10 @@ Outbox는 결과 저장과 알림 작업 저장을 한 DB 트랜잭션에 묶어
 
 10~13주차의 개선 과정, AI 활용, Engineering Decision, Test / Verification을 정리한 [통합 evidence 문서](Portfolio_Upgrade_Evidence.md)를 확인하세요.
 
+## 발표 대본
+
+16장 PPT를 따라 읽을 수 있는 [발표 대본](Presentation_Script.md)도 포함했습니다.
+
 ## 폴더 안내
 
 - `Architecture/` — 시스템 흐름 그림과 트랜잭션 설명

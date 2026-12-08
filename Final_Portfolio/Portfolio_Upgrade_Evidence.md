@@ -124,6 +124,7 @@ AI는 다음 작업을 돕는 데 사용했습니다.
 
 ## 더 보기
 
+- [발표 대본](Presentation_Script.md)
 - [Final Portfolio README](README.md)
 - [Architecture](Architecture/architecture.md)
 - [Test Results](Test_Result/test-results.md)

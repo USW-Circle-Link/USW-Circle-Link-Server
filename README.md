@@ -145,3 +145,10 @@
 ---
 
 # 🟡감사합니다!🟡
+
+
+---
+
+## Portfolio Upgrade
+
+[Final Portfolio: 개선 내용, 구조도, 검증 결과와 증거](docs/final-portfolio/README.md)

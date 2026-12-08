@@ -1,0 +1,293 @@
+{
+  "source": "k6 raw HTTP request durations grouped by operation; no cross-run percentile aggregation",
+  "apiResponseByOperation": {
+    "publishResults": {
+      "requestCount": 18,
+      "failedCount": 0,
+      "failureRate": 0,
+      "p50Ms": 461.1343,
+      "p95Ms": 3280.0869,
+      "p99Ms": 3280.0869,
+      "maxMs": 3280.0869
+    },
+    "readApplicants": {
+      "requestCount": 1260,
+      "failedCount": 0,
+      "failureRate": 0,
+      "p50Ms": 13.5414,
+      "p95Ms": 84.6655,
+      "p99Ms": 1016.1826,
+      "maxMs": 1018.9414
+    },
+    "readApplication": {
+      "requestCount": 323,
+      "failedCount": 0,
+      "failureRate": 0,
+      "p50Ms": 13.684,
+      "p95Ms": 40.4009,
+      "p99Ms": 79.6893,
+      "maxMs": 90.4578
+    },
+    "submitApplication": {
+      "requestCount": 173,
+      "failedCount": 0,
+      "failureRate": 0,
+      "p50Ms": 29.3045,
+      "p95Ms": 78.9703,
+      "p99Ms": 658.3082,
+      "maxMs": 659.9284
+    }
+  },
+  "databaseStatementTiming": {
+    "byOperation": {
+      "publishResults": {
+        "byStatementType": {
+          "INSERT": {
+            "meanMs": 1.697334222222222,
+            "maxMs": 16.8984,
+            "failed": 0,
+            "count": 1350,
+            "p50Ms": 1.3959,
+            "p95Ms": 3.0692,
+            "p99Ms": 4.7351,
+            "totalMs": 2291.4012
+          },
+          "SELECT": {
+            "meanMs": 1.6455307760141094,
+            "maxMs": 12.4873,
+            "failed": 0,
+            "count": 2268,
+            "p50Ms": 1.3348,
+            "p95Ms": 3.1835,
+            "p99Ms": 4.0982,
+            "totalMs": 3732.0638
+          },
+          "UPDATE": {
+            "meanMs": 1.8630752222222224,
+            "maxMs": 9.787,
+            "failed": 0,
+            "count": 900,
+            "p50Ms": 1.5281,
+            "p95Ms": 3.3442,
+            "p99Ms": 5.2433,
+            "totalMs": 1676.7677
+          }
+        }
+      },
+      "readApplicants": {
+        "byStatementType": {
+          "SELECT": {
+            "meanMs": 1.5932082406015038,
+            "maxMs": 49.0072,
+            "failed": 0,
+            "count": 6650,
+            "p50Ms": 1.2479,
+            "p95Ms": 2.8998,
+            "p99Ms": 7.1093,
+            "totalMs": 10594.8348
+          }
+        }
+      },
+      "readApplication": {
+        "byStatementType": {
+          "SELECT": {
+            "meanMs": 1.443404721362229,
+            "maxMs": 12.681,
+            "failed": 0,
+            "count": 1292,
+            "p50Ms": 1.1988,
+            "p95Ms": 2.7077,
+            "p99Ms": 4.065,
+            "totalMs": 1864.8789
+          }
+        }
+      },
+      "submitApplication": {
+        "byStatementType": {
+          "INSERT": {
+            "meanMs": 1.6530265895953755,
+            "maxMs": 6.5197,
+            "failed": 0,
+            "count": 173,
+            "p50Ms": 1.3613,
+            "p95Ms": 4.5524,
+            "p99Ms": 6.3521,
+            "totalMs": 285.9736
+          },
+          "SELECT": {
+            "meanMs": 1.5399659785301403,
+            "maxMs": 10.3063,
+            "failed": 0,
+            "count": 1211,
+            "p50Ms": 1.2925,
+            "p95Ms": 2.8704,
+            "p99Ms": 5.6696,
+            "totalMs": 1864.8988
+          }
+        }
+      }
+    },
+    "measurement": "P6Spy JDBC statement execution elapsed time; excludes application mapping/serialization",
+    "sqlTextCaptured": false,
+    "requestLevelByOperation": {
+      "publishResults": {
+        "statementsPerRequest": {
+          "max": 251,
+          "mean": 251.0,
+          "p95": 251,
+          "p50": 251,
+          "p99": 251,
+          "count": 18
+        },
+        "totalSqlExecutionMsPerRequest": {
+          "p95Ms": 868.0177,
+          "p50Ms": 337.6195,
+          "count": 18,
+          "totalMs": 7700.2327,
+          "p99Ms": 868.0177,
+          "meanMs": 427.7907055555555,
+          "maxMs": 868.0177
+        },
+        "requestCount": 18,
+        "connectionAcquireMsPerRequest": {
+          "p95Ms": 2.4645,
+          "p50Ms": 1.2762,
+          "count": 18,
+          "totalMs": 19.824,
+          "p99Ms": 2.4645,
+          "meanMs": 1.1013333333333335,
+          "maxMs": 2.4645
+        }
+      },
+      "readApplicants": {
+        "statementsPerRequest": {
+          "max": 172,
+          "mean": 5.277777777777778,
+          "p95": 2,
+          "p50": 2,
+          "p99": 132,
+          "count": 1260
+        },
+        "totalSqlExecutionMsPerRequest": {
+          "p95Ms": 21.7549,
+          "p50Ms": 3.3211,
+          "count": 1260,
+          "totalMs": 10594.8348,
+          "p99Ms": 133.5545,
+          "meanMs": 8.408599047619049,
+          "maxMs": 277.2235
+        },
+        "requestCount": 1260,
+        "connectionAcquireMsPerRequest": {
+          "p95Ms": 2.9061,
+          "p50Ms": 1.0297,
+          "count": 1260,
+          "totalMs": 7591.1502,
+          "p99Ms": 60.8833,
+          "meanMs": 6.024722380952381,
+          "maxMs": 643.6529
+        }
+      },
+      "readApplication": {
+        "statementsPerRequest": {
+          "max": 4,
+          "mean": 4.0,
+          "p95": 4,
+          "p50": 4,
+          "p99": 4,
+          "count": 323
+        },
+        "totalSqlExecutionMsPerRequest": {
+          "p95Ms": 11.329,
+          "p50Ms": 4.8625,
+          "count": 323,
+          "totalMs": 1864.8789,
+          "p99Ms": 15.0398,
+          "meanMs": 5.773618885448916,
+          "maxMs": 16.9795
+        },
+        "requestCount": 323,
+        "connectionAcquireMsPerRequest": {
+          "p95Ms": 2.5609,
+          "p50Ms": 1.008,
+          "count": 323,
+          "totalMs": 316.7379,
+          "p99Ms": 4.3057,
+          "meanMs": 0.980612693498452,
+          "maxMs": 7.6147
+        }
+      },
+      "submitApplication": {
+        "statementsPerRequest": {
+          "max": 8,
+          "mean": 8.0,
+          "p95": 8,
+          "p50": 8,
+          "p99": 8,
+          "count": 173
+        },
+        "totalSqlExecutionMsPerRequest": {
+          "p95Ms": 30.3303,
+          "p50Ms": 10.4009,
+          "count": 173,
+          "totalMs": 2150.8724,
+          "p99Ms": 35.0961,
+          "meanMs": 12.432788439306359,
+          "maxMs": 35.1206
+        },
+        "requestCount": 173,
+        "connectionAcquireMsPerRequest": {
+          "p95Ms": 1.9488,
+          "p50Ms": 0.7466,
+          "count": 173,
+          "totalMs": 124.4145,
+          "p99Ms": 2.7676,
+          "meanMs": 0.7191589595375723,
+          "maxMs": 3.3448
+        }
+      }
+    },
+    "connectionAcquireByOperation": {
+      "publishResults": {
+        "meanMs": 1.1013333333333335,
+        "maxMs": 2.4645,
+        "failed": 0,
+        "count": 18,
+        "p50Ms": 1.2762,
+        "p95Ms": 2.4645,
+        "p99Ms": 2.4645,
+        "totalMs": 19.824
+      },
+      "readApplicants": {
+        "meanMs": 6.024722380952381,
+        "maxMs": 643.6529,
+        "failed": 0,
+        "count": 1260,
+        "p50Ms": 1.0297,
+        "p95Ms": 2.9061,
+        "p99Ms": 60.8833,
+        "totalMs": 7591.1502
+      },
+      "readApplication": {
+        "meanMs": 0.980612693498452,
+        "maxMs": 7.6147,
+        "failed": 0,
+        "count": 323,
+        "p50Ms": 1.008,
+        "p95Ms": 2.5609,
+        "p99Ms": 4.3057,
+        "totalMs": 316.7379
+      },
+      "submitApplication": {
+        "meanMs": 0.7191589595375723,
+        "maxMs": 3.3448,
+        "failed": 0,
+        "count": 173,
+        "p50Ms": 0.7466,
+        "p95Ms": 1.9488,
+        "p99Ms": 2.7676,
+        "totalMs": 124.4145
+      }
+    }
+  }
+}

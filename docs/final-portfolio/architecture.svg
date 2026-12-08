@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-labelledby="title desc">
+<title id="title">발표 결과와 비동기 알림 구조</title>
+<desc id="desc">회장의 발표 요청을 API가 처리해 MySQL 한 트랜잭션으로 결과와 Outbox 작업을 저장하고, 작업자가 별도로 FCM에 알림을 전송합니다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#365b9d"/></marker><style>.box{rx:14;stroke-width:2}.title{font:700 18px Segoe UI,Arial,sans-serif;fill:#172b4d}.body{font:15px Segoe UI,Arial,sans-serif;fill:#344563}.label{font:13px Segoe UI,Arial,sans-serif;fill:#365b9d}.arrow{stroke:#365b9d;stroke-width:2.5;fill:none;marker-end:url(#arrow)}</style></defs>
+<rect width="1120" height="520" fill="#f7f9fc" rx="22"/>
+<text x="48" y="54" class="title" style="font-size:25px">동구라미 지원 결과 발표 · 알림 처리 구조</text>
+<rect x="52" y="185" width="170" height="104" fill="#e8f0fe" stroke="#6b8fd6" class="box"/><text x="137" y="221" text-anchor="middle" class="title">동아리 회장</text><text x="137" y="251" text-anchor="middle" class="body">발표 요청</text>
+<rect x="310" y="185" width="190" height="104" fill="#e8f0fe" stroke="#6b8fd6" class="box"/><text x="405" y="221" text-anchor="middle" class="title">발표 API</text><text x="405" y="251" text-anchor="middle" class="body">중복·권한 확인</text>
+<rect x="604" y="102" width="224" height="250" fill="#fff4d6" stroke="#d6a735" class="box"/><text x="716" y="142" text-anchor="middle" class="title">MySQL 트랜잭션</text><rect x="628" y="168" width="176" height="60" fill="#fff" stroke="#d6a735" class="box"/><text x="716" y="194" text-anchor="middle" class="body">발표 결과·회원</text><text x="716" y="215" text-anchor="middle" class="body">상태 저장</text><rect x="628" y="246" width="176" height="74" fill="#fff" stroke="#d6a735" class="box"/><text x="716" y="275" text-anchor="middle" class="body">Outbox 작업</text><text x="716" y="298" text-anchor="middle" class="body">PENDING 저장</text>
+<rect x="900" y="185" width="170" height="104" fill="#e6f6ee" stroke="#5aa77c" class="box"/><text x="985" y="221" text-anchor="middle" class="title">작업자</text><text x="985" y="251" text-anchor="middle" class="body">작업 선점·재시도</text>
+<rect x="900" y="392" width="170" height="78" fill="#f0eaff" stroke="#9675c9" class="box"/><text x="985" y="425" text-anchor="middle" class="title">FCM</text><text x="985" y="450" text-anchor="middle" class="body">알림 접수 응답</text>
+<path d="M222 237 H304" class="arrow"/><text x="263" y="220" text-anchor="middle" class="label">요청</text>
+<path d="M500 237 H598" class="arrow"/><text x="550" y="220" text-anchor="middle" class="label">결과 + 작업</text>
+<path d="M828 276 H894" class="arrow"/><text x="861" y="259" text-anchor="middle" class="label">작업 선점</text>
+<path d="M985 289 V386" class="arrow"/><text x="1015" y="344" class="label">푸시 전송</text>
+<path d="M900 432 H850 V338 H834" class="arrow"/><text x="874" y="415" text-anchor="middle" class="label">SENT / RETRY / FAILED</text>
+<text x="52" y="485" class="body">발표 API는 결과와 알림 작업 저장 후 응답합니다. FCM 접수 완료는 실제 휴대폰 도착을 뜻하지 않습니다.</text>
+</svg>

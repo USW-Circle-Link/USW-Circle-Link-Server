@@ -1,0 +1,36 @@
+{
+  "apiHttp" : 200,
+  "request" : {
+    "method" : "POST",
+    "body" : [ {
+      "aplictUUID" : "fb349287-1e3d-43a3-90cc-4fc2345a3310"
+    }, {
+      "aplictUUID" : "cdeb40ef-ee3f-41bb-9975-32e97b0ed7c9"
+    } ],
+    "path" : "/clubs/c4c4f795-2750-420c-ad1e-e9282c281654/applicants/notifications"
+  },
+  "fcmCallsAtApiReturn" : 0,
+  "stateAtApiReturn" : "2 PENDING tasks, 1 member, 2 published",
+  "finalDb" : {
+    "token2" : "T2",
+    "members" : 1,
+    "token1" : "T1",
+    "a2" : "FAIL/FAIL",
+    "a1" : "PASS/PASS"
+  },
+  "fcmCallsAfterWorker" : 2,
+  "oldestUnfinishedAgeBeforeMs" : 339,
+  "oldestUnfinishedAgeAfterMs" : 0,
+  "tasks" : [ {
+    "id" : 2,
+    "creationToSentRecordMs" : 1295,
+    "state" : "SENT",
+    "attempts" : 1
+  }, {
+    "id" : 3,
+    "creationToSentRecordMs" : 1611,
+    "state" : "SENT",
+    "attempts" : 1
+  } ],
+  "externalServices" : "WireMock FCM and fixed fake bearer only; no Google/Firebase/S3/mail"
+}

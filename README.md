@@ -151,4 +151,4 @@
 
 ## Portfolio Upgrade
 
-[Final Portfolio: 개선 내용, 구조도, 검증 결과와 증거](docs/final-portfolio/README.md)
+[Final Portfolio: 개선 내용, 구조도, 검증 결과와 증거](Final_Portfolio/README.md)

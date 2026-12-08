@@ -45,6 +45,10 @@ Outbox는 결과 저장과 알림 작업 저장을 한 DB 트랜잭션에 묶어
 - 10 VU 시험 통과는 시험한 조건에서의 결과이며 최대 수용량을 의미하지 않습니다. 20 VU는 반복 결과가 안정적이지 않아 통과로 판정하지 않았습니다.
 - Outbox 롤백 증거는 고유 키 오류를 유도한 한 시나리오의 결과입니다.
 
+## Portfolio Upgrade Evidence
+
+10~13주차의 개선 과정, AI 활용, Engineering Decision, Test / Verification을 정리한 [통합 evidence 문서](Portfolio_Upgrade_Evidence.md)를 확인하세요.
+
 ## 폴더 안내
 
 - `Architecture/` — 시스템 흐름 그림과 트랜잭션 설명
